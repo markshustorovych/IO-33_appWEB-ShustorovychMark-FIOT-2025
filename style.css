@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333333FF;
+    background-color: #FFFFFFFF;
+    line-height: 1.5;
+    min-width: 1100px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Instrument Sans', sans-serif;
+}
+
+.container {
+    width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: #E0E0E0FF;
+    padding: 15px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #000000FF;
+}
+
+.nav-bar {
+    background-color: #3B3B3BFF;
+    padding: 8px 20px;
+    border-radius: 4px;
+}
+
+.nav-bar a {
+    color: #AAAAAAFF;
+    text-decoration: none;
+    font-size: 12px;
+    margin: 0 10px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.nav-bar a:hover {
+    color: #FFFFFFFF;
+}
+
+.hero {
+    padding: 80px 0;
+}
+
+.hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 480px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    line-height: 1.1;
+    font-weight: 500;
+    color: #000000FF;
+}
+
+.hero-text p {
+    margin-bottom: 30px;
+    color: #555555FF;
+    font-size: 18px;
+}
+
+.btn-yellow {
+    background-color: #F2C94CFF;
+    color: #FFFFFFFF;
+    border: none;
+    padding: 14px 40px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-yellow:hover {
+    opacity: 0.9;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.featured {
+    padding: 40px 0 80px;
+}
+
+.featured h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-weight: 500;
+    color: #000000FF;
+}
+
+.cards-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 218px;
+    height: 316px;
+    background-color: #C4B5B2FF;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+}
+
+.card-img-wrapper {
+    width: 100%;
+    height: 180px;
+    background-color: #D9D9D9FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.card-img-wrapper img {
+    width: 157px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #000000FF;
+    background-color: #2D9CDBFF;
+}
+
+.card h3 {
+    align-self: flex-start;
+    padding-left: 20px;
+    margin-bottom: auto;
+    font-size: 20px;
+    font-weight: 400;
+    color: #000000FF;
+    font-family: 'Instrument Sans', sans-serif;
+}
+
+.btn-learn {
+    width: 150px;
+    height: 44px;
+    background-color: #D9D9D9FF;
+    border: none;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-bottom: 25px;
+    color: #000000FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.info-section {
+    padding: 40px 0 80px;
+}
+
+.info-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.offer-col, .table-col {
+    flex: 1;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+    font-weight: 500;
+    color: #000000FF;
+}
+
+.offer-list {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.offer-list li {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+    display: flex;
+    font-weight: 400;
+    color: #000000FF;
+}
+
+.offer-list li span {
+    margin-right: 15px;
+}
+
+.comparison-table {
+    width: 296px;
+    height: 230px;
+    border-collapse: collapse;
+    border: 1px solid #000000FF;
+    background-color: #D9D9D9FF;
+    table-layout: fixed;
+}
+
+.comparison-table th, .comparison-table td {
+    border: 1px solid #000000FF;
+    padding: 5px;
+    color: #000000FF;
+    vertical-align: middle;
+    font-family: 'Inter', sans-serif;
+}
+
+.comparison-table th {
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.comparison-table th:first-child {
+    text-align: left;
+    padding-left: 10px;
+}
+
+.comparison-table td {
+    text-align: center;
+    font-size: 12px;
+}
+
+.comparison-table td:first-child {
+    text-align: left;
+    padding-left: 10px;
+}
+
+.comparison-table tr:nth-child(2) td:first-child,
+.comparison-table tr:nth-child(3) td:first-child {
+    font-size: 20px;
+}
+
+footer {
+    background-color: #F2C94CFF;
+    padding: 60px 0 40px;
+}
+
+.footer-content {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-text {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #222222FF;
+    line-height: 1.4;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.subscribe-form input[type="email"] {
+    padding: 12px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    width: 280px;
+    background-color: #D9D9D9FF;
+    color: #777777FF;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-subscribe {
+    background-color: #FF0000FF;
+    color: #FFFFFFFF;
+    border: none;
+    padding: 12px 30px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-subscribe:hover {
+    background-color: #CC0000FF;
+}
+
+.logic-link-container {
+    margin-top: 10px;
+}
+
+.logic-link {
+    color: #333333FF;
+    text-decoration: underline;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.logic-link:hover {
+    text-decoration: none;
+}
